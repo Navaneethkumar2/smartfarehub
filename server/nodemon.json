@@ -1,0 +1,7 @@
+{
+  "watch": ["src", "seed", ".env"],
+  "ext": "js,json,sql",
+  "ignore": ["node_modules"],
+  "exec": "node src/index.js",
+  "delay": 300
+}

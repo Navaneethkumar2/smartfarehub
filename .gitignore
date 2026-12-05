@@ -1,0 +1,23 @@
+# dependencies & build output
+node_modules/
+client/dist/
+
+# secrets and local config
+.env
+.env.*
+!.env.example
+
+# runtime data (generated on each machine)
+server/uploads/
+server/logs/
+*.log
+
+# database dumps contain real user data
+*.sql
+!server/src/schema.sql
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

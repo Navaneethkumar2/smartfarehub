@@ -16,6 +16,7 @@ server/logs/
 *.sql
 !server/src/schema.sql
 
+
 # OS / editor
 .DS_Store
 Thumbs.db
